@@ -3627,13 +3627,13 @@
         "omanik_telefon": "56571833",
         "omanik_epost": "lauri@vergisadam.ee",
         "koduleht": "https://www.vergisadam.ee/",
-        "sadamakapteni_nimi": "Elmo Ehrlich",
-        "sadamakapteni_telefon": "+372 55567349",
-        "sadamakapteni_epost": "elmo@kroonikeskus.ee",
+        "sadamakapteni_nimi": "Lauri Loit",
+        "sadamakapteni_telefon": "+372 5556 7349",
+        "sadamakapteni_epost": "info@vergisadam.ee",
         "max_pikkus": "23.9",
         "max_laius": "10.0",
         "max_sygavus": "2.8",
-        "modified_date": "17.08.2026"
+        "modified_date": "23.11.2026"
       },
       "geometry": {
         "type": "Point",
