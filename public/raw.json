@@ -472,7 +472,7 @@
         "max_pikkus": "340.0",
         "max_laius": "42.0",
         "max_sygavus": "10.3",
-        "modified_date": "24.07.2026"
+        "modified_date": "16.12.2026"
       },
       "geometry": {
         "type": "Point",
@@ -2723,14 +2723,14 @@
         "omanik": "Harku Vallavalitsus",
         "omanik_telefon": "+372 6003848",
         "omanik_epost": "harku@harku.ee",
-        "koduleht": "-",
+        "koduleht": "https://www.harku.ee/",
         "sadamakapteni_nimi": "Aarne Mandre",
         "sadamakapteni_telefon": "+372 5089340",
         "sadamakapteni_epost": "aarne.mandre@gmail.com",
-        "max_pikkus": "11.0",
+        "max_pikkus": "12.0",
         "max_laius": "3.0",
-        "max_sygavus": "0.7",
-        "modified_date": "11.06.2024"
+        "max_sygavus": "1.3",
+        "modified_date": "15.12.2026"
       },
       "geometry": {
         "type": "Point",
